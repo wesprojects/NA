@@ -2,6 +2,8 @@
 
 Duct layout for the back edgebander: the branch off the main trunk goes from 6 in to 8 in. What to buy, where each piece goes, and the order they go in.
 
+**[Download ducting (Collada .dae)](https://wesprojects.github.io/NA/NA_ducting.dae)**: ducting only, with the new 8 in back branch. Inches, Z up, each piece a named group.
+
 ![The new 8 in branch in green, from the 10 in trunk to the Y over the back edgebander, parts lettered A to F](images/new_parts_in.png)
 
 *The new 8 in branch (green). The letters match the parts list.*
